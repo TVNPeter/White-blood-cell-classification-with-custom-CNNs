@@ -1,5 +1,5 @@
 [project]
-name = "itpr"
+name = "wbc_classification_with_custom_cnns"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
